@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Todo Application</h1>
+  <div class="input-box">
+    <input type="text" id="taskInput" placeholder="Enter task">
+
+    <select id="priority">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+
+    <input type="date" id="dueDate">
+
+    <button id="addBtn">Add Task</button>
+  </div>
+
+  <p id="error"></p>
+  <input type="text" id="search" placeholder="Search tasks...">
+
+  <!-- Filters -->
+  <div class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="completed">Completed</button>
+    <button data-filter="pending">Pending</button>
+  </div>
+  <div class="stats">
+    <p>Total: <span id="total">0</span></p>
+    <p>Completed: <span id="completed">0</span></p>
+    <p>Pending: <span id="pending">0</span></p>
+  </div>
+
+  <button id="clearAll">Clear All</button>
+
+  <ul id="taskList"></ul>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
